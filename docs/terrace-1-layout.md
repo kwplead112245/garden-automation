@@ -8,14 +8,18 @@ Terrace 1 is two halves with a 2 ft walkway between them.
 
 ## Growing areas
 
+Sizes are given as length along the terrace x depth across it.
+
 | Area | Size | Square feet |
 |---|---|---|
 | House-side bed | 32 ft x 5 ft | 160 |
-| Raised beds 1 to 3 | about 6 ft x 4 ft each | about 72 in total |
+| Raised beds 1 to 3 | about 4 ft x 6 ft each | about 72 in total |
 | Hugelkultur mound | smaller than a raised bed, not measured | not counted |
 | **Total without the mound** | | **about 232** |
 
 The mound is at the far end of the raised-bed side, about 4.5 ft from the chicken coop. The original garden drawing labels it "Raised Bed 4".
+
+From front to back, Terrace 1 is about 13 ft: 5 ft of house-side bed, the 2 ft walkway and 6 ft of raised beds. This is an estimate from the sizes above, not a measurement.
 
 ## Equipment in the original drawing
 
