@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1a1a1a" role="img" aria-label="Terrace 1 sketch, not to scale">
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="bold">Terrace 1 (not to scale)</text>
+<rect x="24" y="70" width="130" height="240" rx="4" fill="#f1e3cf" stroke="#444"/>
+<text x="89.0" y="195" text-anchor="middle">Chicken coop</text>
+<rect x="166" y="74" width="76" height="66" rx="20" fill="#cfe3f5" stroke="#444"/>
+<text x="204.0" y="102" text-anchor="middle">Barrel</text>
+<text x="204.0" y="122" text-anchor="middle">50 gal</text>
+<rect x="276" y="74" width="116" height="90" rx="40" fill="#dcebc8" stroke="#444"/>
+<text x="334.0" y="114" text-anchor="middle">Hugelkultur</text>
+<text x="334.0" y="134" text-anchor="middle">mound</text>
+<rect x="424" y="74" width="150" height="90" rx="4" fill="#dcebc8" stroke="#444"/>
+<text x="499.0" y="114" text-anchor="middle">Raised bed 3</text>
+<text x="499.0" y="134" text-anchor="middle">about 6 x 4 ft</text>
+<rect x="596" y="74" width="150" height="90" rx="4" fill="#dcebc8" stroke="#444"/>
+<text x="671.0" y="114" text-anchor="middle">Raised bed 2</text>
+<text x="671.0" y="134" text-anchor="middle">about 6 x 4 ft</text>
+<rect x="768" y="74" width="150" height="90" rx="4" fill="#dcebc8" stroke="#444"/>
+<text x="843.0" y="114" text-anchor="middle">Raised bed 1</text>
+<text x="843.0" y="134" text-anchor="middle">about 6 x 4 ft</text>
+<rect x="284" y="174" width="652" height="36" fill="#eeeeee"/><text x="610" y="197" text-anchor="middle">Walkway, 2 ft</text>
+<rect x="256" y="220" width="680" height="90" rx="4" fill="#dcebc8" stroke="#444"/>
+<text x="596.0" y="260" text-anchor="middle">House-side bed</text>
+<text x="596.0" y="280" text-anchor="middle">32 x 5 ft</text>
+<path d="M154 188H276M154 182v12M276 164v30" stroke="#444" fill="none"/><text x="205" y="180" text-anchor="middle" font-size="13">about 4.5 ft</text>
+<text x="596" y="350" text-anchor="middle">House side</text><text x="596" y="60" text-anchor="middle">Terrace 2 side</text></svg>
