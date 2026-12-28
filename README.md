@@ -21,7 +21,7 @@ Watering is manual, slow and uneven. The current soaker hoses overwater some are
 
 Automated start and stop is deliberately left out of phase 1. Knowing which planters are dry is already a step forward, even if the water is turned on by hand: progress over perfection.
 
-Terrace 1 is the pilot. Automation comes next, in phase 2, on Terrace 1 only, so the bugs are worked out there before the system expands to the rest of the garden. See [all phases](docs/requirements.md#phases).
+Terrace 1 is the pilot. Automation comes next, in phase 2, on Terrace 1 only, with the first automated valve due by July 1, 2027. It stays there so the bugs are worked out before the system expands to the rest of the garden. See [all phases](docs/requirements.md#phases).
 
 ![Terrace 1 sketch: the 32 by 5 foot house-side bed, a 2 foot walkway, three raised beds and a mound, with the rain barrel and chicken coop past the mound](docs/images/terrace-1.svg)
 

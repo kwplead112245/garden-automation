@@ -39,7 +39,9 @@ Out of scope: automatic valves, Terrace 2, the berry patch, blueberries and pota
 
 ### Phase 2: automated start and stop on Terrace 1
 
-Terrace 1 is the pilot. Its mix of crops makes it a good place to work out the bugs, so automation is added and proven there before the system expands to other areas. No date is set.
+Terrace 1 is the pilot. Its mix of crops makes it a good place to work out the bugs, so automation is added and proven there before the system expands to other areas.
+
+**Milestone:** the first automated valve is working by July 1, 2027. The rest of phase 2 has no date yet.
 
 ### Later phases
 
@@ -59,3 +61,4 @@ Expansion starts only after the Terrace 1 pilot. The order of phases 3 and 4 is 
 | Beta program | March 12 | May 10 |
 | **Garden launch (phase 1 deadline)** | | **April 15** |
 | Scale and optimization | April 16 | June 1 |
+| **First automated valve (phase 2 milestone)** | | **July 1** |
