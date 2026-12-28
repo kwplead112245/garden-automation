@@ -16,9 +16,11 @@ P2 is the highest priority in use and P5 the lowest.
 | R2 | Identify when planters need to be watered | High | High | P2 | Yes, with phone notifications |
 | R3 | Water one or more planters independently of the others | High | High | P2 | Yes, with valves worked by hand |
 | R4 | Be off grid and solar powered | Medium | Medium | P3 | In the garden; see the note below |
-| R5 | Start and stop automatically | Medium | High | P5 | No, later phase |
+| R5 | Start and stop automatically | Medium | High | P5 | No, phase 2 |
 
 **R4:** everything in the garden is to be solar powered. The Raspberry Pi is expected to sit at the garage and use garage power.
+
+**R5:** P5 means phase 1 does not depend on it. It still comes before expansion, because Terrace 1 is the pilot.
 
 Longevity and low price matter most when choosing how to meet R1. Sustained water pressure is the main concern.
 
@@ -35,15 +37,18 @@ In scope:
 
 Out of scope: automatic valves, Terrace 2, the berry patch, blueberries and potatoes.
 
+### Phase 2: automated start and stop on Terrace 1
+
+Terrace 1 is the pilot. Its mix of crops makes it a good place to work out the bugs, so automation is added and proven there before the system expands to other areas. No date is set.
+
 ### Later phases
 
-The order below is a proposal, not a decision, and has no dates. What is settled is that blueberries and potatoes come after phase 1, and that automated start and stop is the lowest priority.
+Expansion starts only after the Terrace 1 pilot. The order of phases 3 and 4 is a proposal, and neither has a date.
 
-| Proposed phase | Scope |
+| Phase | Scope |
 |---|---|
-| 2 | Terrace 2 and the berry patch: watering, monitoring and notifications |
-| 3 | Blueberries and potatoes: water lines and sensors, which the garden drawing does not show yet |
-| 4 | Automated start and stop |
+| 3 | Terrace 2 and the berry patch: watering, monitoring and notifications |
+| 4 | Blueberries and potatoes: water lines and sensors, which the garden drawing does not show yet |
 
 ## 2027 roadmap
 

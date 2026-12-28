@@ -10,7 +10,7 @@ None of these is decided. Move each answer into the relevant document when it is
 | 4 | Which crops will Terrace 1 grow? | Candidates are peas, beans, collards, tomatoes, kale, chard, zucchini and squash. Crops affect water needs and question 5. |
 | 5 | Is coop roof water suitable for these crops? | Runoff from a roof can carry bacteria from droppings, and several candidates are leafy greens. See below. |
 | 6 | How big is the hugelkultur mound? | It is not in the area or water estimates yet. |
-| 7 | What order should the phases after phase 1 take? | The order in [Requirements and phases](requirements.md#later-phases) is only a proposal. |
+| 7 | Should Terrace 2 and the berry patch come before blueberries and potatoes? | The order of phases 3 and 4 in [Requirements and phases](requirements.md#later-phases) is only a proposal. |
 
 ## Coop roof water on food crops
 
