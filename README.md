@@ -27,6 +27,6 @@ Terrace 1 is the pilot. Automation comes next, in phase 2, on Terrace 1 only, wi
 
 ## Documentation
 
-- [Requirements and phases](docs/requirements.md): the problem, prioritized requirements, phases and 2027 roadmap
+- [Requirements and phases](docs/requirements.md): the problem, prioritized requirements, research requirements, phases and 2027 roadmap
 - [Terrace 1 layout](docs/terrace-1-layout.md): dimensions, planned equipment, barrel and water supply
 - [Open questions](docs/open-questions.md): what still needs an answer before phase 1 can be designed

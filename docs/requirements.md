@@ -24,6 +24,20 @@ P2 is the highest priority in use and P5 the lowest.
 
 Longevity and low price matter most when choosing how to meet R1. Sustained water pressure is the main concern.
 
+## Research requirements
+
+| ID | Requirement | Priority | Status |
+|---|---|---|---|
+| RR1 | Establish whether the barrel's water quality is suitable for the Terrace 1 crops | Not set | Not started |
+
+**RR1: water quality.** The barrel collects water from the chicken coop roof. The research has to answer:
+
+1. Is the barrel water safe to use on each Terrace 1 crop?
+2. What testing or treatment would it need?
+3. When is tap water the better choice?
+
+*Suggestion, not a decision:* finish this before buying phase 1 parts, because the answer affects which beds the barrel can feed. What is known so far is in [Open questions](open-questions.md#coop-roof-water-on-food-crops).
+
 ## Phases
 
 ### Phase 1: Terrace 1, working by April 15, 2027

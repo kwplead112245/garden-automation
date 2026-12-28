@@ -4,14 +4,14 @@ None of these is decided. Move each answer into the relevant document when it is
 
 | # | Question | Why it matters |
 |---|---|---|
-| 1 | Is coop roof water suitable for the crops in Terrace 1? | Runoff from a roof can carry bacteria from droppings, and several candidate crops are leafy greens. See the recommendation below. |
+| 1 | Is coop roof water suitable for the crops in Terrace 1? | Runoff from a roof can carry bacteria from droppings, and several candidate crops are leafy greens. Tracked as research requirement [RR1](requirements.md#research-requirements); see the interim recommendation below. |
 | 2 | Which crops will Terrace 1 grow, and where? | Candidates are peas, beans, collards, tomatoes, kale, chard, zucchini and squash. Crops decide how much water is needed and which source is safe for each bed. |
 | 3 | Gravity feed or a pump? | The beds are low enough for gravity, but the pressure is low, under 2 psi with a full barrel and less as it empties. It depends on what the drip parts need. A pump also uses budget and solar power. |
 | 4 | How long is the hose run from the house tap, and how far does it climb? | Both reduce the flow that reaches Terrace 1. |
 
 ## Coop roof water on food crops
 
-**Recommendation, not a decision:**
+**Interim recommendation, not a decision,** until the [water quality research](requirements.md#research-requirements) is done:
 
 - **Collards, kale and chard:** use tap water.
 - **Tomatoes, peas and beans:** barrel water only if the barrel is treated and the water goes on the soil, never on the plants. Grow them on supports, off the ground.
