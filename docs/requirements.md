@@ -45,7 +45,7 @@ Terrace 1 is the pilot. Its mix of crops makes it a good place to work out the b
 
 ### Later phases
 
-Expansion starts only after the Terrace 1 pilot. The order of phases 3 and 4 is a proposal, and neither has a date.
+Expansion starts only after the Terrace 1 pilot. Phases 3 and 4 have no dates yet.
 
 | Phase | Scope |
 |---|---|
